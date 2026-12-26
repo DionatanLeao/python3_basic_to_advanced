@@ -1,1 +1,2 @@
-print('Hello, world!')
+# Permite escrever um comentário
+print(123)
